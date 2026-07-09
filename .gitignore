@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local config (Telegram token, API keys)
+.env
+.env.*
+!.env.example
+
+# Playwright login session (contains cookies — do not commit)
+sessions/
+
+# Generated reports
+output/*.xlsx
+output/*.xls
+
+# Debug captures from step2
+debug/*.html
+debug/*.png
+
+# Run logs (cron / daily job)
+logs/
+*.log
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
